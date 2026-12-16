@@ -1,20 +1,18 @@
 #!/bin/bash
-# This script calculates simple interest given principal,
-# annual rate of interest and time period in years.
-
-# Do not use this in production. Sample purpose only.
-
-# Author: Upkar Lidder (IBM)
-# Additional Authors:
-# mahamudul-chowdhury
-
+# Simple Interest Calculator
+# Calculates simple interest given principal, annual rate of
+# interest, and time period in years.
+#
+# Author: Mahamudul Chowdhury
+# Originally based on an IBM course project.
+#
 # Input:
 # p, principal amount
 # t, time period in years
 # r, annual rate of interest
-
+#
 # Output:
-# simple interest = p*t*r
+# simple interest = p * t * r / 100
 
 echo "Enter the principal:"
 read p
